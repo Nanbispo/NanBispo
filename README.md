@@ -58,3 +58,8 @@ Interesse em Arquitetura de Software, automação de processos e integração de
     style="width:35%; height:195px; object-fit:contain; display:block; margin-left:0;"
   />
 </div>
+
+
+<p align="center">
+     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
